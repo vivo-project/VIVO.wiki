@@ -2,6 +2,8 @@
 
 # Semantic Versioning
 
+*Some background (please remove from final draft):  I proposed semantic versioning to the VIVO Steering Group in 2015 (see https://goo.gl/OiqCyr ) The proposal was never approved. It can, of course, be recycled.  The concern is for a major release that does not contain end user features, and so can not be easily marketed to institutional stakeholders.  The recent discussion of VIVO 1.10 vs VIVO 2.0 recently replayed these concerns. Mike*
+
 # Release Policies
 
 # Process for Suggesting Changes
