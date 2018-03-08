@@ -19,3 +19,16 @@ Development contributions and collaboration take place primarily in this reposit
 1. A pull request may be merged when 2 or more committers (excluding the author) have responded with 👍/+1, and after 5 business days have passed with no committers having responded with 👎/-1 nor "More Time Needed". 
 1. Minor updates, such as those that affect only whitespace and typo fixes may be merged according to the rules above without waiting for 5 business days.
 1. No pull request may ever be merged by the author of the pull request.
+
+# Process for Merging Changes
+After a pull-request has been reviewed and is ready to be committed to the code base...
+
+## In GitHub
+1. Squash-merge in GitHub
+1. Ensure that merge commit comment does not include trivial notes (e.g. Removed whitespace)
+1. Ensure that merge commit contains link to JIRA ticket (e.g. Resolves with `link-to-jira-ticket`)
+## In JIRA
+1. Close JIRA ticket
+1. Change status to Fixed (or status that is appropriate)
+1. Add link to GitHub commit in JIRA comment
+1. Select next release for appropriate project for Fix Version
