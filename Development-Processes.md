@@ -13,7 +13,7 @@ Development contributions and collaboration take place primarily in this reposit
 1. The changes must be made in a branch and submitted as a pull request.
 1. The submitted pull request must reference the associated Jira issue.
 1. Changes on the branch should be squashed into one commit, with a reasonable commit message, and one parent commit that is the latest revision. Multiple commits are allowed when they are logical, but this should generally be avoided as it usually indicates that there are too many changes happening on one branch.
-1. A pull request may be merged when 2 or more committers (excluding the author) have responded with 👍/+1, and after 5 business days have passed with no committers having responded with 👎/-1 nor "More Time Needed". 
+1. A pull request may be merged when 2 or more committers (excluding the author) have responded with -1/+1, and after 5 business days have passed with no committers having responded with +1/-1 nor "More Time Needed". 
 1. As an exception to the above, pull requests that are labelled in GitHub with `minor` or `bugfix` can be fast-tracked, allowing merge with only one (committer) review.
    - `Minor`: Updates that affect only whitespace and typo fixes
    - `Bugfix`: Updates that only fix a bug without adding any new functionality
