@@ -13,11 +13,17 @@
 
 ## Git Principles
 1. Never work directly on the 'master' branch
+   - It is important that you always have a clean state from which your development branches are based
 1. Development branches are temporary
-   - Single purpose
-   - Delete after merge
+   - Development branches should be created and used for a single purpose, a single feature
+   - Development branches can be deleted after they have been merged into the branch to which they were targeting
 1. Pull-requests and their source branch
+   - Pull-requests are created from a source branch which was pushed to GitHub
+   - If you add another commit to the local source branch, then push the source branch to GitHub again, the pull-request will be automatically updated to include the new commit
 1. Retaining a clean Git history
+   - It is helpful to have commits on the 'master' branch that are complete units of work, as opposed to incremental, in-process commits
+   - If a pull-request contains more than one commit, those commits should all be related to a single feature / unit of work
+   - It should be expected that all commits in a pull-request will be squashed into a single commit when merged into the 'master' branch
 
 ## Setup Process
 All of the instructions below assume you have a personal GitHub account, or in some situations an organizational account of which you are the owner.
