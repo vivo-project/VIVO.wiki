@@ -99,7 +99,7 @@ One of the primary reasons for having a fork of a repository is to contribute ba
 1. Update branch that tracks the upstream 'master' branch
    - Over time, the upstream repository will continue to have additional commits added to it.
    - It is important that your clone stays up to date with the changes in the upstream repository
-   - To do that, you simply need to pull the upstream changes into your local branch that was create to track the upstream 'master' branch
+   - To do that, you simply need to pull the upstream changes into your local branch that was created to track the upstream 'master' branch
       ```
       $ git checkout upstream-master
       $ git pull
