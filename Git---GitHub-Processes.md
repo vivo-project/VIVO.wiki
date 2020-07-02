@@ -121,7 +121,7 @@ In this example, you want a commit from branch 'feature-xyz' to be copied on to 
       ```
       $ git log feature-xyz
       ```
-   - This will should the commits on branch, 'feature-xyz'.
+   - This will show the commits on branch, 'feature-xyz'.
    - Make a copy of the commit hash identifier for the commit that will be copied
 1. Establish development branch
    - Checkout your development branch, then "cherry-pick" the commit that you want from 'feature-xyz'
