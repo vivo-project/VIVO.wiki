@@ -10,6 +10,7 @@
 1. _Remote_ - A GitHub repository with which your local clone has a connection. Automatically, your local clone will have a "remote" to the GitHub repository which you cloned. It is also possible to add other "remotes", i.e. connections from your local clone to other GitHub repositories.
 1. _Branch_ - A copy of the code/files, isolated from changes on other branches. Branches can be created from other branches, and destroyed without losing anything other than the changes found within that branch.
 1. _Commit_ - A unit of work that represents an incremental improvement/fix/update to the code. Branches are composed of a series of "commits". "Commits" can be copied between branches.
+1. _Pull-request_ - A submission via GitHub, of changes from a source branch to a target branch. The source branch should be up to date with the target branch, with the addition of one or more commits that represent the submitted changes. [Reference](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
 
 ## Git Principles
 1. Never work directly on the 'master' branch
