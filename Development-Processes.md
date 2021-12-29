@@ -1,7 +1,3 @@
-# Project Branches
-
-# Release Policies
-
 # Process for Suggesting Changes
 Development contributions and collaboration take place primarily in this repository on GitHub and in [GitHub issues](https://github.com/vivo-project/VIVO/issues). When changes for revision (pull requests) are submitted, they must adhere to the following criteria:
 
