@@ -1,4 +1,4 @@
-**Note: Images and Diagrams helping with the descriptions below will be added soon**
+**Todo: Add Images and Diagrams to help clarify the descriptions below**
 
 ## Terminology
 
@@ -87,7 +87,7 @@ One of the primary reasons for having a fork of a repository is to contribute ba
    - In this step you make changes, and commit those changes to your development branch ("feature-123")
    - See [reference](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
 1. Push development branch to personal fork repository
-   - Once you have finished with the single task for which your development branch was create, and you have committed those changes, it is time to push your development branch up to your personal fork:
+   - Once you have finished with the single task for which your development branch was created, and you have committed those changes, it is time to push your development branch up to your personal fork:
       ```
       $ git push origin feature-123:feature-123
       ```
