@@ -10,7 +10,7 @@ Development contributions and collaboration take place primarily in this reposit
 # Process for Reviewing Contribution
 1. A pull request may be merged when 2 or more committers (excluding the author) have responded with +1, and after 2 months have passed with no committers having responded with -1 nor "More Time Needed". 
 1. As an exception to the above, pull requests that are labelled in GitHub with `small PR` can be fast-tracked, allowing merge with only one (committer) review.
-1. **No pull request may ever be merged by the author of the pull request.**
+1. **No pull request into the main branch may ever be merged by the author of the pull request or any person affiliated with the same entity as the author.**
 
 # Process for Merging Contribution
 After a pull-request has been reviewed and is ready to be committed to the code base
